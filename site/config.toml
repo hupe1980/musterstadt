@@ -1,0 +1,30 @@
+base_url = "https://hupe1980.github.io/musterstadt"
+title = "musterstadt"
+description = "Stadtwerke Musterstadt, runnable: the Open Utility Stack's platforms as one town on Docker Compose, running journeys such as the 24-hour supplier switch end to end and recording every message."
+default_language = "en"
+author = "hupe1980"
+
+compile_sass = false
+build_search_index = false
+generate_feeds = false
+minify_html = true
+
+[link_checker]
+internal_level = "error"
+
+[markdown]
+insert_anchor_links = "heading"
+smart_punctuation = false
+bottom_footnotes = true
+
+[markdown.highlighting]
+style = "class"
+light_theme = "ayu-light"
+dark_theme = "ayu-dark"
+
+[extra]
+repository = "https://github.com/hupe1980/musterstadt"
+name = "musterstadt"
+version = "0.0.1"
+umbrella = "https://hupe1980.github.io/open-utility-stack/"
+license = "MIT OR Apache-2.0"

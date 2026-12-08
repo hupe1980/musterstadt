@@ -1,0 +1,7 @@
+# musterstadt
+
+> Stadtwerke Musterstadt, runnable: the Open Utility Stack's platforms as one town on Docker Compose, running journeys such as the 24-hour supplier switch end to end and recording every message. MIT OR Apache-2.0. Version 0.0.1 holds the setup; no journey runs yet.
+
+- Source: https://github.com/hupe1980/musterstadt
+- Status: https://hupe1980.github.io/musterstadt/docs/status/
+- Open Utility Stack: https://hupe1980.github.io/open-utility-stack/

@@ -1,0 +1,19 @@
+[package]
+name = "musterstadt"
+version = "0.0.1"
+edition = "2024"
+rust-version = "1.85"
+description = "Stadtwerke Musterstadt, runnable: the Open Utility Stack's journeys end to end on Docker Compose"
+homepage = "https://hupe1980.github.io/musterstadt/"
+repository = "https://github.com/hupe1980/musterstadt"
+license = "MIT OR Apache-2.0"
+# The runner serves this repository only; it is not published to crates.io.
+publish = false
+
+[dependencies]
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[lints.clippy]
+pedantic = { level = "warn", priority = -1 }
